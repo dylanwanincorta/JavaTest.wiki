@@ -1,0 +1,1 @@
+[How to get attribute value using XPath in Java?](http://stackoverflow.com/questions/25259836/how-to-get-attribute-value-using-xpath-in-java)
