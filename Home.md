@@ -9,11 +9,11 @@ Just create a lib directory and dump everything there.
 This is the window environment variable
 
     Name: CLASSPATH
-    Value: .;C:\Java\lib\*
+    Value: .;C:\\Java\\lib\\*
 
 I just put all the jar file there to 
 
-    "C:\Java\lib\."
+    "C:\\Java\\lib\\."
 
 Otherwise, I need to specify 
 
