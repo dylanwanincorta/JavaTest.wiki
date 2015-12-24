@@ -12,10 +12,13 @@ This is the window environment variable
     Value: .;C:\Java\lib\*
 
 I just put all the jar file there to 
+
     "C:\Java\lib\."
 
 Otherwise, I need to specify 
+
     "javac -cp <classpath>" 
+
 during compilation time.
 
 
